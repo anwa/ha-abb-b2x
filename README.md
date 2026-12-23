@@ -9,8 +9,8 @@ share a single connection, also those of other integrations that use it.
 
 This is an unofficial project, not affiliated with ABB.
 
-> **Status:** Version 0.1.0 has been tested against a simulated meter only, not
-> against a real one yet.
+> **Status:** Version 0.1.0 runs with a real B23 112-100 (firmware B1.28.0).
+> Other variants have been tested against a simulated meter only.
 
 ## Requirements
 

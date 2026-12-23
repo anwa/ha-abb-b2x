@@ -10,8 +10,8 @@ anderer Integrationen, die sie nutzen.
 
 Dies ist ein inoffizielles Projekt ohne Verbindung zu ABB.
 
-> **Stand:** Version 0.1.0 ist nur an einem nachgebildeten Zähler getestet, noch
-> nicht an einem echten.
+> **Stand:** Version 0.1.0 läuft mit einem echten B23 112-100 (Firmware
+> B1.28.0). Andere Ausführungen sind nur an einem nachgebildeten Zähler getestet.
 
 ## Voraussetzungen
 
