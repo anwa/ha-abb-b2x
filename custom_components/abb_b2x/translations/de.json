@@ -1,0 +1,209 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ABB-Zähler hinzufügen",
+        "data": {
+          "name": "Name",
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus-Adresse"
+        },
+        "data_description": {
+          "host": "IP-Adresse oder Hostname des Modbus-TCP-Wandlers, an dem der Zähler hängt.",
+          "unit_id": "Die am Zähler eingestellte Adresse, 1 bis 247."
+        }
+      },
+      "reconfigure": {
+        "title": "Verbindung ändern",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus-Adresse"
+        },
+        "data_description": {
+          "host": "IP-Adresse oder Hostname des Modbus-TCP-Wandlers, an dem der Zähler hängt.",
+          "unit_id": "Die am Zähler eingestellte Adresse, 1 bis 247."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Der Zähler antwortet nicht. Prüfe Host, Port und Modbus-Adresse.",
+      "device_in_use": "Der Wandler wird bereits mit anderen Verbindungseinstellungen genutzt.",
+      "not_abb": "An dieser Adresse antwortet ein Gerät, aber kein ABB B21, B23 oder B24."
+    },
+    "abort": {
+      "already_configured": "Dieser Zähler ist bereits eingerichtet.",
+      "reconfigure_successful": "Die Verbindung wurde geändert.",
+      "wrong_meter": "An dieser Adresse antwortet ein anderer Zähler."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Abfrageintervall"
+        },
+        "data_description": {
+          "scan_interval": "Wie oft Leistung, Strom und Spannung gelesen werden. Die Energiezähler werden einmal pro Minute gelesen."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "voltage_l1": {
+        "name": "Spannung L1"
+      },
+      "voltage_l2": {
+        "name": "Spannung L2"
+      },
+      "voltage_l3": {
+        "name": "Spannung L3"
+      },
+      "voltage_l1_l2": {
+        "name": "Spannung L1-L2"
+      },
+      "voltage_l2_l3": {
+        "name": "Spannung L2-L3"
+      },
+      "voltage_l1_l3": {
+        "name": "Spannung L1-L3"
+      },
+      "current_l1": {
+        "name": "Strom L1"
+      },
+      "current_l2": {
+        "name": "Strom L2"
+      },
+      "current_l3": {
+        "name": "Strom L3"
+      },
+      "current_n": {
+        "name": "Strom Neutralleiter"
+      },
+      "frequency": {
+        "name": "Frequenz"
+      },
+      "active_power": {
+        "name": "Leistung"
+      },
+      "active_power_l1": {
+        "name": "Leistung L1"
+      },
+      "active_power_l2": {
+        "name": "Leistung L2"
+      },
+      "active_power_l3": {
+        "name": "Leistung L3"
+      },
+      "reactive_power": {
+        "name": "Blindleistung"
+      },
+      "reactive_power_l1": {
+        "name": "Blindleistung L1"
+      },
+      "reactive_power_l2": {
+        "name": "Blindleistung L2"
+      },
+      "reactive_power_l3": {
+        "name": "Blindleistung L3"
+      },
+      "apparent_power": {
+        "name": "Scheinleistung"
+      },
+      "apparent_power_l1": {
+        "name": "Scheinleistung L1"
+      },
+      "apparent_power_l2": {
+        "name": "Scheinleistung L2"
+      },
+      "apparent_power_l3": {
+        "name": "Scheinleistung L3"
+      },
+      "power_factor": {
+        "name": "Leistungsfaktor"
+      },
+      "power_factor_l1": {
+        "name": "Leistungsfaktor L1"
+      },
+      "power_factor_l2": {
+        "name": "Leistungsfaktor L2"
+      },
+      "power_factor_l3": {
+        "name": "Leistungsfaktor L3"
+      },
+      "phase_angle": {
+        "name": "Phasenwinkel"
+      },
+      "phase_angle_l1": {
+        "name": "Phasenwinkel L1"
+      },
+      "phase_angle_l2": {
+        "name": "Phasenwinkel L2"
+      },
+      "phase_angle_l3": {
+        "name": "Phasenwinkel L3"
+      },
+      "quadrant": {
+        "name": "Quadrant"
+      },
+      "quadrant_l1": {
+        "name": "Quadrant L1"
+      },
+      "quadrant_l2": {
+        "name": "Quadrant L2"
+      },
+      "quadrant_l3": {
+        "name": "Quadrant L3"
+      },
+      "active_energy_import": {
+        "name": "Energie Bezug"
+      },
+      "active_energy_export": {
+        "name": "Energie Einspeisung"
+      },
+      "active_energy_net": {
+        "name": "Energie Saldo"
+      },
+      "reactive_energy_import": {
+        "name": "Blindenergie Bezug"
+      },
+      "reactive_energy_export": {
+        "name": "Blindenergie Einspeisung"
+      },
+      "reactive_energy_net": {
+        "name": "Blindenergie Saldo"
+      },
+      "apparent_energy_import": {
+        "name": "Scheinenergie Bezug"
+      },
+      "apparent_energy_export": {
+        "name": "Scheinenergie Einspeisung"
+      },
+      "apparent_energy_net": {
+        "name": "Scheinenergie Saldo"
+      },
+      "active_energy_import_l1": {
+        "name": "Energie Bezug L1"
+      },
+      "active_energy_import_l2": {
+        "name": "Energie Bezug L2"
+      },
+      "active_energy_import_l3": {
+        "name": "Energie Bezug L3"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "Der Zähler antwortet nicht: {error}"
+    },
+    "wrong_meter": {
+      "message": "An dieser Adresse antwortet ein anderer Zähler. Wurde der Zähler getauscht, füge den neuen als neues Gerät hinzu."
+    },
+    "not_abb": {
+      "message": "Das Gerät an dieser Adresse ist kein ABB B21, B23 oder B24."
+    }
+  }
+}

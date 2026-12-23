@@ -1,0 +1,14 @@
+{
+  "domain": "abb_b2x",
+  "name": "ABB B21/B23/B24",
+  "codeowners": ["@anwa"],
+  "config_flow": true,
+  "dependencies": ["modbus"],
+  "documentation": "https://github.com/anwa/ha-abb-b2x",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/anwa/ha-abb-b2x/issues",
+  "loggers": ["modbus_connection", "tmodbus"],
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,209 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add an ABB meter",
+        "data": {
+          "name": "Name",
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus address"
+        },
+        "data_description": {
+          "host": "IP address or host name of the Modbus TCP gateway the meter is connected to.",
+          "unit_id": "The address set on the meter, from 1 to 247."
+        }
+      },
+      "reconfigure": {
+        "title": "Change the connection",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "unit_id": "Modbus address"
+        },
+        "data_description": {
+          "host": "IP address or host name of the Modbus TCP gateway the meter is connected to.",
+          "unit_id": "The address set on the meter, from 1 to 247."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No answer from the meter. Check host, port and Modbus address.",
+      "device_in_use": "The gateway is already in use with different connection settings.",
+      "not_abb": "A device answered at this address, but it is not an ABB B21, B23 or B24."
+    },
+    "abort": {
+      "already_configured": "This meter is already set up.",
+      "reconfigure_successful": "The connection was changed.",
+      "wrong_meter": "A different meter answered at this address."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Reading interval"
+        },
+        "data_description": {
+          "scan_interval": "How often power, current and voltage are read. Energy counters are read once a minute."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "voltage_l1": {
+        "name": "Voltage L1"
+      },
+      "voltage_l2": {
+        "name": "Voltage L2"
+      },
+      "voltage_l3": {
+        "name": "Voltage L3"
+      },
+      "voltage_l1_l2": {
+        "name": "Voltage L1-L2"
+      },
+      "voltage_l2_l3": {
+        "name": "Voltage L2-L3"
+      },
+      "voltage_l1_l3": {
+        "name": "Voltage L1-L3"
+      },
+      "current_l1": {
+        "name": "Current L1"
+      },
+      "current_l2": {
+        "name": "Current L2"
+      },
+      "current_l3": {
+        "name": "Current L3"
+      },
+      "current_n": {
+        "name": "Current neutral"
+      },
+      "frequency": {
+        "name": "Frequency"
+      },
+      "active_power": {
+        "name": "Power"
+      },
+      "active_power_l1": {
+        "name": "Power L1"
+      },
+      "active_power_l2": {
+        "name": "Power L2"
+      },
+      "active_power_l3": {
+        "name": "Power L3"
+      },
+      "reactive_power": {
+        "name": "Reactive power"
+      },
+      "reactive_power_l1": {
+        "name": "Reactive power L1"
+      },
+      "reactive_power_l2": {
+        "name": "Reactive power L2"
+      },
+      "reactive_power_l3": {
+        "name": "Reactive power L3"
+      },
+      "apparent_power": {
+        "name": "Apparent power"
+      },
+      "apparent_power_l1": {
+        "name": "Apparent power L1"
+      },
+      "apparent_power_l2": {
+        "name": "Apparent power L2"
+      },
+      "apparent_power_l3": {
+        "name": "Apparent power L3"
+      },
+      "power_factor": {
+        "name": "Power factor"
+      },
+      "power_factor_l1": {
+        "name": "Power factor L1"
+      },
+      "power_factor_l2": {
+        "name": "Power factor L2"
+      },
+      "power_factor_l3": {
+        "name": "Power factor L3"
+      },
+      "phase_angle": {
+        "name": "Phase angle"
+      },
+      "phase_angle_l1": {
+        "name": "Phase angle L1"
+      },
+      "phase_angle_l2": {
+        "name": "Phase angle L2"
+      },
+      "phase_angle_l3": {
+        "name": "Phase angle L3"
+      },
+      "quadrant": {
+        "name": "Quadrant"
+      },
+      "quadrant_l1": {
+        "name": "Quadrant L1"
+      },
+      "quadrant_l2": {
+        "name": "Quadrant L2"
+      },
+      "quadrant_l3": {
+        "name": "Quadrant L3"
+      },
+      "active_energy_import": {
+        "name": "Energy import"
+      },
+      "active_energy_export": {
+        "name": "Energy export"
+      },
+      "active_energy_net": {
+        "name": "Energy net"
+      },
+      "reactive_energy_import": {
+        "name": "Reactive energy import"
+      },
+      "reactive_energy_export": {
+        "name": "Reactive energy export"
+      },
+      "reactive_energy_net": {
+        "name": "Reactive energy net"
+      },
+      "apparent_energy_import": {
+        "name": "Apparent energy import"
+      },
+      "apparent_energy_export": {
+        "name": "Apparent energy export"
+      },
+      "apparent_energy_net": {
+        "name": "Apparent energy net"
+      },
+      "active_energy_import_l1": {
+        "name": "Energy import L1"
+      },
+      "active_energy_import_l2": {
+        "name": "Energy import L2"
+      },
+      "active_energy_import_l3": {
+        "name": "Energy import L3"
+      }
+    }
+  },
+  "exceptions": {
+    "cannot_connect": {
+      "message": "The meter does not answer: {error}"
+    },
+    "wrong_meter": {
+      "message": "A different meter answered at this address. If the meter was replaced, add the new one as a new device."
+    },
+    "not_abb": {
+      "message": "The device at this address is not an ABB B21, B23 or B24."
+    }
+  }
+}
